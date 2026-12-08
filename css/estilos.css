@@ -1,0 +1,205 @@
+:root {
+  --color-crema: #FFF9F3;  
+      /* mi fondo principal 
+   */
+  --color-cafe: #443223;     
+  
+  
+  --color-terracota: #A5703D;  /* mis botones, bordes y acentos */
+
+
+  --color-latte: #DBC4A5;      /* mis tarjetas */
+}
+
+
+
+
+
+/* Box Model  */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--color-crema);
+  color: var(--color-cafe);
+  font-family: 'Lato', sans-serif;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+}
+
+h1, h2, h3, .navbar-brand {
+  font-family: 'Playfair Display', serif;
+  color: var(--color-cafe);
+}
+
+
+
+
+
+/* navegación de la pagina */
+#barra-navegacion {
+  background-color: var(--color-cafe);
+  border-bottom: 3px solid var(--color-terracota);
+  position: sticky;
+  top: 0;
+  z-index: 1020;
+  padding: 12px 0;
+}
+
+#barra-navegacion .navbar-brand {
+  color: var(--color-crema);
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+#barra-navegacion .nav-link {
+  color: var(--color-latte);
+  margin-left: 12px;
+  padding: 6px 12px;
+  border-radius: 6px;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+/* Pseudoclase :hover en enlaces de mi menú */
+#barra-navegacion .nav-link:hover,
+#barra-navegacion .nav-link.active {
+  background-color: var--color-terracota;
+  color: var(--color-crema);
+}
+
+#barra-navegacion .navbar-toggler {
+  border-color: var--color-latte;
+  background-color: var--color-terracota;
+}
+
+
+
+
+.hero-seccion {
+  background-color: var(--color-latte);
+  border-bottom: 2px solid var(--color-terracota);
+  padding: 48px 0;
+  margin-bottom: 40px;
+}
+
+.hero-imagen {
+  border-radius: 12px;
+  border: 3px solid var(--color-crema);
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+/* Botones  */
+.boton-atico {
+  background-color: var(--color-terracota);
+  color: var(--color-crema);
+  border: 2px solid var(--color-terracota);
+  padding: 10px 22px;
+  border-radius: 8px;
+  font-weight: 700;
+  text-decoration: none;
+  display: inline-block;
+  transition: background-color 0.25s ease, transform 0.2s ease;
+}
+
+.boton-atico:hover {
+  background-color: var(--color-cafe);
+  border-color: var(--color-cafe);
+  color: var(--color-crema);
+  transform: translateY(-2px);
+}
+
+
+
+
+
+/* mis tarjetas del inicio y mi catálogo */
+.tarjeta-personalizada {
+  background-color: var(--color-crema);
+  border: 2px solid var(--color-latte);
+  border-radius: 12px;
+  overflow: hidden;
+  height: 100%;
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.tarjeta-personalizada:hover {
+  transform: translateY(-4px);
+  border-color: var(--color-terracota);
+}
+
+.tarjeta-personalizada img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.tarjeta-personalizada .card-body {
+  padding: 20px;
+}
+
+.precio-producto {
+  color: var(--color-terracota);
+  font-weight: 700;
+  font-size: 1.1rem;
+  margin-bottom: 0;
+}
+
+/*  etiquetas en mi catálogo */
+.tarjeta-catalogo {
+  position: relative;
+}
+
+.etiqueta-nuevo {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background-color: var(--color-terracota);
+  color: var(--color-crema);
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  border: 1px solid var(--color-crema);
+}
+
+.titulo-encerrado {
+  background-color: var(--color-terracota);
+  border: 2px solid var(--color-crema);
+  border-radius: 8px;
+  padding: 8px 14px;
+  display: inline-block;
+  color: var(--color-crema);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.inosotros {
+  border-radius: 12px;                 
+  border: 3px solid var(--color-terracota); 
+}
+
+.sobrenosotros {
+    max-width: 400px; 
+  border-radius: 12px;
+  border: 3px solid var(--color-latte);
+}
+
+.subrayado {
+  text-decoration: underline;
+  text-decoration-color: var(--color-terracota); 
+  text-underline-offset: 4px;                    
+}
+
+.imagen-ubicacion {
+     border-radius: 12px;                 
+  border: 3px solid var(--color-latte); 
+
+}
